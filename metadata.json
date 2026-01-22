@@ -1,0 +1,7 @@
+{
+  "name": "LiveFace Guard",
+  "description": "A pure frontend liveness detection application using MediaPipe. It verifies user presence via Blink, Mouth Open, Head Shake, and Nod actions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
